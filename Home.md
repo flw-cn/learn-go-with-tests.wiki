@@ -4,4 +4,4 @@
 
 [foo][]
 
-[foox]: http://example.com/hello/foo
+[foo]: http://example.com/hello/foo
