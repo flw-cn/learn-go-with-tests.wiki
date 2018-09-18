@@ -1,36 +1,34 @@
-**Welcome** _to the **learn-go-with-tests**_ ~~wiki~~!
+markdown test cases:
 
-* Normal
-* **Bold**
-* *Italic*
+* Case 1.0: Normal
+* Case 1.1: **Bold Text**
+* Case 1.2: *Italic Text*
+* Case 1.3: **Bold * _ Text**
+* Case 1.4: *Italic _ Text*
 
-* __Bold__
-* _Italic_
+* Case 2.1: __Bold Text__
+* Case 2.2: _Italic Text_
+* Case 2.3: __Bold * _ Text__
+* Case 2.4: _Italic * Text_
 
-* ***Bold * Italic***
-* ___Bold * Italic___
-* *__Bold Italic__*
-* _**Bold Italic**_
-* **_Bold Italic_**
-* __*Bold Italic*__
+* Case 3.1: ***Bold _ Italic __ Text***
+* Case 3.2: ___Bold * Italic ** Text___
+* Case 3.3: *__Bold _ Italic ** Text__*
+* Case 3.4: _**Bold * Italic __ Text**_
+* Case 3.5: **_Bold * Italic __ Text_**
+* Case 3.6: __*Bold _ Italic ** Text*__
 
-* ~~Deleted~~
-* ~~**Deleted Bold**~~
-* ~~*Deleted Italic*~~
+* Case 4.1: ~~Deleted Nromal Text~~
+* Case 4.2: ~~Deleted * Normal _ Text~~
+* Case 4.3: ~~Deleted ** Normal __ Text~~
+* Case 4.4: ~~**Deleted * Bold __ Text**~~
+* Case 4.5: ~~*Deleted Italic _ Text*~~
+* Case 4.6: ~~__Deleted _ Bold ** Text__~~
+* Case 4.7: ~~_Deleted Italic * Text_~~
 
-* ~~__Deleted Bold__~~
-* ~~_Deleted Italic_~~
-
-* ~~***Deleted Bold Italic***~~
-* ~~___Deleted Bold Italic___~~
-* ~~*__Deleted Bold Italic__*~~
-* ~~_**Deleted Bold Italic**_~~
-* ~~**_Deleted Bold Italic_**~~
-* ~~__*Deleted Bold Italic*__~~
-
-
-[foo](foo)
-
-[foo][]
-
-[foo]: http://example.com/hello/foo
+* Case 5.1: ~~***Deleted Bold _ Italic __ Text***~~
+* Case 5.2: ~~___Deleted Bold * Italic ** Text___~~
+* Case 5.3: ~~*__Deleted Bold _ Italic ** Text__*~~
+* Case 5.4: ~~_**Deleted Bold * Italic __ Text**_~~
+* Case 5.5: ~~**_Deleted Bold * Italic __ Text_**~~
+* Case 5.6: ~~__*Deleted Bold _ Italic ** Text*__~~
