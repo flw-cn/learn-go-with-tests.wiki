@@ -103,5 +103,5 @@ markdown test cases:
 * Case 2.5.5: ~~**_`Deleted Bold * Italic __ Code`_**~~
 * Case 2.5.6: ~~__*`Deleted Bold _ Italic ** Code`*__~~
 
-* Case 3.1.1: ^^Super Script^^
-* Case 3.1.2: ,,Super Script,,
+* Case 3.1.1: **~~*`Deleted Bold * _ ** __ Italic Code`*~~**
+* Case 3.1.2: _~~__`Delted Bold * _ ** __ Italic Code`__~~_
