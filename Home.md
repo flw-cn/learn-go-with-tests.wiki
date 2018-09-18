@@ -2,4 +2,6 @@
 
 [foo](foo)
 
-[foo][faa]
+[foo][]
+
+[foo]: http://example.com/hello/foo
