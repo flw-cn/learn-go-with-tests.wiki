@@ -7,8 +7,8 @@
 * __Bold__
 * _Italic_
 
-* ***Bold Italic***
-* ___Bold Italic___
+* ***Bold * Italic***
+* ___Bold * Italic___
 * *__Bold Italic__*
 * _**Bold Italic**_
 * **_Bold Italic_**
