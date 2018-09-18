@@ -105,3 +105,6 @@ markdown test cases:
 
 * Case 3.1.1: **~~*`Deleted Bold * _ ** __ Italic Code`*~~**
 * Case 3.1.2: _~~__`Delted Bold * _ ** __ Italic Code`__~~_
+
+* Case 4.1: $foo$ $bar$
+* Case 4.2: $123$ $456$
