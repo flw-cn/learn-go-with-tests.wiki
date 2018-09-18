@@ -108,3 +108,6 @@ markdown test cases:
 
 * Case 4.1: $foo$ $bar$
 * Case 4.2: $123$ $456$
+
+* Case 5.1: foo**bold**bar hello*italic*world
+* Case 5.2: foo__bold__bar hello_italic_world
