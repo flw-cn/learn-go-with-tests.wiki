@@ -111,3 +111,15 @@ markdown test cases:
 
 * Case 5.1: foo**bold**bar hello*italic*world
 * Case 5.2: foo__bold__bar hello_italic_world
+
+**bold foo
+bar**
+
+__bold foo
+bar__
+
+_italic foo
+bar_
+
+*italic foo
+bar*
